@@ -425,7 +425,7 @@ Below is a list of available fields, which allow filtering resources:
 |:--|:---|:--|
 **resource_type_id**|<li>**eq** (_default_)  </li><li>neq</li><li>any</li><li>none</li>| `"resource_type_id:eq": 1`<br>`"resource_type_id:neq": 2`<br>`"resource_type_id:any": [1,2]`<br>`"resource_type_id:none": [3,4]`
 **name**|<li class="nowrap">**has** (_default_)&nbsp;&nbsp;</li><li>miss</li><li>eq</li><li>neq</li>|`"name:has": "c"`<br>`"name:miss": "c"`<br>`"name:eq": "Amy Jones"`<br>`"name:neq": "Amy Jones"`
-**roles**| <li>**any** (_default_)</li><li>none</li><li>all</li><li>ex</li>|`"roles:any": [2,5]`<br>`"roles:none": [2,5]`<br>`"roles:all": [4,6]`<br>`"roles:ex": [4,6]`
+**roles**| <li>**any** (_default_)</li><li>none</li><li>all</li><li>ex</li><li>primary</li><li>not_primary</li>|`"roles:any": [2,5]`<br>`"roles:none": [2,5]`<br>`"roles:all": [4,6]`<br>`"roles:ex": [4,6]`<br>`"roles:primary": [3,5]`<br>`"roles:not_primary": [3,5]`
 **tags**|<li>**any** (_default_)</li><li>none</li><li>all</li><li>ex</li>| `"tags:any": ["tagA","tagB"]`<br>`"tags:none": ["tagA","tagB"]`<br>`"tags:all": ["tagA","tagB"]`<br>`"tags:ex": ["tagA","tagB"]`
 **email**|<li>**has** (_default_)</li><li>miss</li><li>eq</li><li>neq</li>| `"email:has": "a"`<br>`"email:miss": "a"`<br>`"email:eq": "abc@mycompany.com"`<br>`"email:neq": "abc@mycompany.com"`
 **phone**|<li>**has** (_default_)</li><li>miss</li><li>eq</li><li>neq</li>|`"phone:has": "753" `<br>`"phone:miss": "753" `<br> `"phone:eq": "(485)555-0202"`<br> `"phone:neq": "(485)555-0202"`
