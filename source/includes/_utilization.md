@@ -186,7 +186,7 @@ start=2022-05-01&end=2022-05-31&data=actual,planned" \
         "id": 1,
         "name": "Albert Murphy",
         "total_actual_hrs": 10.4,
-        "total_planned_hrs": 160.79,
+        "total_planned_hrs": 160.79
       },
       {
         "id": 8,
@@ -255,20 +255,20 @@ start=2022-05-01&end=2022-05-05&data=actual,planned&daily_hrs=true" \
         "2022-05-02": 2.0,
         "2022-05-03": 5.0,
         "2022-05-04": 0.0,
-        "2022-05-05": 3.0,
+        "2022-05-05": 3.0
         },
         "daily_planned_hrs": {
         "2022-05-01": 5.0,
         "2022-05-02": 5.0,
         "2022-05-03": 5.0,
         "2022-05-04": 3.0,
-        "2022-05-05": 0.0,
+        "2022-05-05": 0.0
         },
 
         "id": 1,
         "name": "Albert Murphy",
         "total_actual_hrs": 13.0,
-        "total_planned_hrs": 18.0,
+        "total_planned_hrs": 18.0
       },
       {
         "daily_actual_hrs": {
@@ -276,20 +276,20 @@ start=2022-05-01&end=2022-05-05&data=actual,planned&daily_hrs=true" \
         "2022-05-02": 4.0,
         "2022-05-03": 4.0,
         "2022-05-04": 4.0,
-        "2022-05-05": 5.0,
+        "2022-05-05": 5.0
         },
         "daily_planned_hrs": {
         "2022-05-01": 8.0,
         "2022-05-02": 8.0,
         "2022-05-03": 8.0,
         "2022-05-04": 8.0,
-        "2022-05-05": 8.0,
+        "2022-05-05": 8.0
         },
 
         "id": 8,
         "name": "Ayn Dante",
         "total_actual_hrs": 21.0,
-        "total_planned_hrs": 40.0,
+        "total_planned_hrs": 40.0
       },      
       {...},
       {...}      

@@ -17,6 +17,7 @@ curl -v \
 > Example Response 
  
 ```json
+[
 {
    "id": 43,
    "code": "rate_from",
@@ -51,7 +52,7 @@ curl -v \
     "maxnum": 99999,
     "is_system_defined": true,
     "is_required": true
-}
+},
 {
     "id": 65,
     "code": "time_end",
@@ -66,7 +67,7 @@ curl -v \
     "display_name": "Performing Role",
     "field_type": "ROLEPS",
     "is_required": false,
-    "is_system_defined": true
+    "is_system_defined": true,
     "options": [
          {
             "id": 5,
@@ -117,7 +118,7 @@ curl -v \
     "is_required": false,
     "is_system_defined": true
 }
-
+]
 ```
 
 

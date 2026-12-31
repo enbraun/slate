@@ -17,6 +17,7 @@ curl -v \
 > Example Response 
  
 ```json
+[
 {
    "id": 43,
    "code": "rate_from",
@@ -58,7 +59,7 @@ curl -v \
     "display_name": "Ends",
     "field_type": "DATIM",
     "is_required": true,
-    "is_system_defined": true
+    "is_system_defined": true,
     "maxdate": "2099-12-31",
     "mindate": "1900-01-01"
 },
@@ -68,7 +69,7 @@ curl -v \
     "display_name": "Performing Role",
     "field_type": "ROLEPS",
     "is_required": false,
-    "is_system_defined": true
+    "is_system_defined": true,
     "options": [
          {
             "id": 5,
@@ -119,7 +120,7 @@ curl -v \
     "display_name": "Starts",
     "field_type": "DATIM",
     "is_required": true,
-    "is_system_defined": true
+    "is_system_defined": true,
     "maxdate": "2099-12-31",
     "mindate": "1900-01-01"
 },
@@ -165,7 +166,7 @@ curl -v \
     "is_required": false,
     "is_system_defined": true
 }
-
+]
 ```
 
 

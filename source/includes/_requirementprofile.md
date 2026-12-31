@@ -17,6 +17,7 @@ curl -v \
 > Example Response 
  
 ```json
+[
 {
     "id": 29,
     "code": "effort",
@@ -110,7 +111,7 @@ curl -v \
     "is_required": false,
     "is_system_defined": true
 }
-
+]
 ```
 
 

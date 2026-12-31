@@ -53,7 +53,7 @@
   "approver":{
     "name": "John Smith",
     "id": 1146
-  },
+  }
 }
 ```
 
@@ -217,7 +217,7 @@ start=2021-07-01&end=2021-07-31&offset=1&limit=10" \
       "approver":{
         "name": "John Smith",
         "id": 1146
-      },
+      }
     },
     { ... },
     { ... }
@@ -308,7 +308,7 @@ curl -v -X GET "https://app.eresourcescheduler.cloud/rest/v1/timesheet/25" \
   "approver":{
     "name": "John Smith",
     "id": 1146
-  },
+  }
 }
 ```
 Retrieves the details of an existing timesheet entry. You only need to  provide the unique timesheet identifier that was returned upon timesheet creation.
@@ -407,7 +407,7 @@ start=2021-07-01&end=2021-07-31" \
       "approver":{
         "name": "John Smith",
         "id": 1146
-      },
+      }
     },
     { ... },
     { ... }
@@ -435,10 +435,10 @@ Below is a list of available fields, which allow filtering of timesheet entries:
 :--|  :---    |  :---     |  :--- |
 **role_id**|<li class="nowrap">**any** (_default_)  </li><li>none</li><li>eq</li><li>neq</li>| `"role_id:any": [1,2]`<br>`"role_id:none": [1,2]`<br>`"role_id:eq": 1`<br>`"role_id:neq": 1`
 **tags**|<li>**any** (_default_)</li><li>none</li><li>all</li><li>ex</li>| `"tags:any": ["tagA","tagB"]`<br>`"tags:none": ["tagA","tagB"]`<br>`"tags:all": ["tagA","tagB"]`<br>`"tags:ex": ["tagA","tagB"]`
-**created_on**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"created_on:eq": ["2021-07-08T00:00:00]`<br>`"created_on:lt": ["2021-07-08T00:00:00]`<br>`"created_on:gt": ["2021-07-08T59:59:59"]`<br>`"created_on:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"created_on:bt": ["2021-07-08T00:00:00", ""]` <br>`"created_on:bt": ["", "2021-07-10T23:59:59"]` <br>`"created_on:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"created_on:ex": ["2021-07-08T00:00:00", ""]` <br>`"created_on:ex": ["", "2021-07-10T23:59:59"]]` 
-**modified_on**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"modified_on:eq": ["2021-07-08T00:00:00]`<br>`"modified_on:lt": ["2021-07-08T00:00:00]`<br>`"modified_on:gt": ["2021-07-08T59:59:59"]`<br>`"modified_on:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"modified_on:bt": ["2021-07-08T00:00:00", ""]` <br>`"modified_on:bt": ["", "2021-07-10T23:59:59"]` <br>`"modified_on:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"modified_on:ex": ["2021-07-08T00:00:00", ""]` <br>`"modified_on:ex": ["", "2021-07-10T23:59:59"]]` 
-**approval_time**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"approval_time:eq": ["2021-07-08T00:00:00]`<br>`"approval_time:lt": ["2021-07-08T00:00:00]`<br>`"approval_time:gt": ["2021-07-08T59:59:59"]`<br>`"approval_time:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"approval_time:bt": ["2021-07-08T00:00:00", ""]` <br>`"approval_time:bt": ["", "2021-07-10T23:59:59"]` <br>`"approval_time:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"approval_time:ex": ["2021-07-08T00:00:00", ""]` <br>`"approval_time:ex": ["", "2021-07-10T23:59:59"]]` 
-**submitted_on**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"submitted_on:eq": ["2021-07-08T00:00:00]`<br>`"submitted_on:lt": ["2021-07-08T00:00:00]`<br>`"submitted_on:gt": ["2021-07-08T59:59:59"]`<br>`"submitted_on:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"submitted_on:bt": ["2021-07-08T00:00:00", ""]` <br>`"submitted_on:bt": ["", "2021-07-10T23:59:59"]` <br>`"submitted_on:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"submitted_on:ex": ["2021-07-08T00:00:00", ""]` <br>`"submitted_on:ex": ["", "2021-07-10T23:59:59"]]` 
+**created_on**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"created_on:eq": ["2021-07-08T00:00:00"]`<br>`"created_on:lt": ["2021-07-08T00:00:00"]`<br>`"created_on:gt": ["2021-07-08T59:59:59"]`<br>`"created_on:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"created_on:bt": ["2021-07-08T00:00:00", ""]` <br>`"created_on:bt": ["", "2021-07-10T23:59:59"]` <br>`"created_on:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"created_on:ex": ["2021-07-08T00:00:00", ""]` <br>`"created_on:ex": ["", "2021-07-10T23:59:59"]` 
+**modified_on**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"modified_on:eq": ["2021-07-08T00:00:00"]`<br>`"modified_on:lt": ["2021-07-08T00:00:00"]`<br>`"modified_on:gt": ["2021-07-08T59:59:59"]`<br>`"modified_on:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"modified_on:bt": ["2021-07-08T00:00:00", ""]` <br>`"modified_on:bt": ["", "2021-07-10T23:59:59"]` <br>`"modified_on:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"modified_on:ex": ["2021-07-08T00:00:00", ""]` <br>`"modified_on:ex": ["", "2021-07-10T23:59:59"]` 
+**approval_time**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"approval_time:eq": ["2021-07-08T00:00:00"]`<br>`"approval_time:lt": ["2021-07-08T00:00:00"]`<br>`"approval_time:gt": ["2021-07-08T59:59:59"]`<br>`"approval_time:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"approval_time:bt": ["2021-07-08T00:00:00", ""]` <br>`"approval_time:bt": ["", "2021-07-10T23:59:59"]` <br>`"approval_time:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"approval_time:ex": ["2021-07-08T00:00:00", ""]` <br>`"approval_time:ex": ["", "2021-07-10T23:59:59"]` 
+**submitted_on**|<li>**eq** (_default_)</li><li>lt</li><li>gt</li><li>bt</li><li>ex</li>| `"submitted_on:eq": ["2021-07-08T00:00:00"]`<br>`"submitted_on:lt": ["2021-07-08T00:00:00"]`<br>`"submitted_on:gt": ["2021-07-08T59:59:59"]`<br>`"submitted_on:bt": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]`<br>`"submitted_on:bt": ["2021-07-08T00:00:00", ""]` <br>`"submitted_on:bt": ["", "2021-07-10T23:59:59"]` <br>`"submitted_on:ex": ["2021-07-08T00:00:00", "2021-07-10T23:59:59"]` <br>`"submitted_on:ex": ["2021-07-08T00:00:00", ""]` <br>`"submitted_on:ex": ["", "2021-07-10T23:59:59"]` 
 **created_by**|<li>**eq** (_default_)</li><li>neq</li><li>any</li><li>none</li>| `"created_by:eq": 1`<br>`"created_by:neq": 1`<br>`"created_by:any": [1, 2]`<br>`"created_by:none": [1, 2]`
 **modified_by**|<li>**eq** (_default_)</li><li>neq</li><li>any</li><li>none</li>| `"modified_by:eq": 1`<br>`"modified_by:neq": 1`<br>`"modified_by:any": [1, 2]`<br>`"modified_by:none": [1, 2]`
 **approver**|<li>**eq** (_default_)</li><li>neq</li><li>any</li><li>none</li>| `"approver:eq": 1`<br>`"approver:neq": 1`<br>`"approver:any": [1, 2]`<br>`"approver:none": [1, 2]`
