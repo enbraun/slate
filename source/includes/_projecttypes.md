@@ -34,7 +34,7 @@
         "field_type": "EMAIL",
         "placeholder_text": "Enter valid email id",
         "maxlength": 254,
-        "regex": "^[a-zA-Z]+[a-zA-Z0-9._]+@[a-zA-Z]+\.[a-zA-Z.]{2,5}$",
+        "regex": "^[a-zA-Z]+[a-zA-Z0-9._]+@[a-zA-Z]+\\.[a-zA-Z.]{2,5}$",
         "is_required": false,
         "is_system_defined": true
       },
@@ -175,7 +175,7 @@ curl -v \
                 "description": null
              },
              {...}   
-          ],
+          ]
       },
       {
         "id": 11,
@@ -184,7 +184,7 @@ curl -v \
         "field_type": "EMAIL",
         "placeholder_text": "Enter valid email id",
         "maxlength": 254,
-        "regex": "^[a-zA-Z]+[a-zA-Z0-9._]+@[a-zA-Z]+\.[a-zA-Z.]{2,5}$",
+        "regex": "^[a-zA-Z]+[a-zA-Z0-9._]+@[a-zA-Z]+\\.[a-zA-Z.]{2,5}$",
         "is_required": false,
         "is_system_defined": true
       },
@@ -271,7 +271,7 @@ curl -v \
                   "description": null
               },
               {...}   
-            ],
+            ]
         },
         {
           "id": 11,
@@ -280,7 +280,7 @@ curl -v \
           "field_type": "EMAIL",
           "placeholder_text": "Enter valid email id",
           "maxlength": 254,
-          "regex": "^[a-zA-Z]+[a-zA-Z0-9._]+@[a-zA-Z]+\.[a-zA-Z.]{2,5}$",
+          "regex": "^[a-zA-Z]+[a-zA-Z0-9._]+@[a-zA-Z]+\\.[a-zA-Z.]{2,5}$",
           "is_required": false,
           "is_system_defined": true
         },
